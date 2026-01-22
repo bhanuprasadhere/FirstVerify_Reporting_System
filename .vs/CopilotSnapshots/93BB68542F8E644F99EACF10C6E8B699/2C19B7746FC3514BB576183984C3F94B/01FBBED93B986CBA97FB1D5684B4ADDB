@@ -1,0 +1,164 @@
+﻿using FirstVerify.Reporting.Api.Models;
+using FirstVerify.Reporting.Api.Services;
+using Microsoft.AspNetCore.Mvc;
+
+namespace FirstVerify.Reporting.Api.Controllers;
+
+/// <summary>
+/// API controller for report generation and metadata retrieval.
+/// </summary>
+[ApiController]
+[Route("api")]
+public class ReportController : ControllerBase
+{
+    private readonly IDatabaseConnection _db;
+    private readonly IPivotSQLGenerator _pivotGenerator;
+    private readonly ILogger<ReportController> _logger;
+
+    /// <summary>
+    /// Initializes a new instance of the ReportController class.
+    /// </summary>
+    public ReportController(
+        IDatabaseConnection db,
+        IPivotSQLGenerator pivotGenerator,
+        ILogger<ReportController> logger)
+    {
+        _db = db;
+        _pivotGenerator = pivotGenerator;
+        _logger = logger;
+    }
+
+    /// <summary>
+    /// Fetch all unique QuestionText values from the database.
+    /// Used by frontend to dynamically generate question checkboxes.
+    /// </summary>
+    [HttpGet("metadata")]
+    [ProducesResponseType(typeof(MetadataResponse), 200)]
+    [ProducesResponseType(500)]
+    public async Task<ActionResult<MetadataResponse>> GetMetadata()
+    {
+        try
+        {
+            var questions = await _db.GetMetadataAsync();
+            _logger.LogInformation($"Metadata fetched: {questions.Count} questions available");
+
+            return Ok(new MetadataResponse
+            {
+                Questions = questions,
+                Count = questions.Count
+            });
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError($"Error fetching metadata: {ex.Message}");
+            return StatusCode(500, new { error = ex.Message });
+        }
+    }
+
+    /// <summary>
+    /// Generate a PIVOT report based on selected questions.
+    /// </summary>
+    [HttpPost("generate-report")]
+    [ProducesResponseType(typeof(ReportResponse), 200)]
+    [ProducesResponseType(typeof(ErrorResponse), 400)]
+    [ProducesResponseType(500)]
+    public async Task<ActionResult<ReportResponse>> GenerateReport([FromBody] ReportRequest request)
+    {
+        try
+        {
+            // Validate input
+            if (request?.SelectedQuestions == null || request.SelectedQuestions.Count == 0)
+            {
+                return BadRequest(new ErrorResponse
+                {
+                    Error = "At least one question must be selected",
+                    StatusCode = 400
+                });
+            }
+
+            // Generate SQL query
+            var query = _pivotGenerator.GenerateSql(request.SelectedQuestions);
+            _logger.LogInformation($"Generated PIVOT query for {request.SelectedQuestions.Count} questions");
+
+            // Execute query
+            var rows = await _db.ExecuteQueryAsync(query);
+
+            // Get column names from first row if available
+            var columns = rows.Count > 0 ? rows[0].Keys.ToList() : new List<string>();
+
+            // Generate column aliases for UI
+            var columnAliases = _pivotGenerator.GetColumnAliases(request.SelectedQuestions);
+
+            var response = new ReportResponse
+            {
+                Columns = columns,
+                ColumnAliases = columnAliases,
+                Rows = rows,
+                TotalRows = rows.Count
+            };
+
+            _logger.LogInformation($"Report generated: {rows.Count} rows returned");
+            return Ok(response);
+        }
+        catch (ArgumentException ex)
+        {
+            _logger.LogWarning($"Validation error: {ex.Message}");
+            return BadRequest(new ErrorResponse
+            {
+                Error = ex.Message,
+                StatusCode = 400
+            });
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError($"Error generating report: {ex.Message}");
+            return StatusCode(500, new ErrorResponse
+            {
+                Error = ex.Message,
+                StatusCode = 500
+            });
+        }
+    }
+
+    /// <summary>
+    /// Health check endpoint.
+    /// </summary>
+    [HttpGet("health")]
+    [ProducesResponseType(typeof(HealthCheckResponse), 200)]
+    [ProducesResponseType(typeof(HealthCheckResponse), 503)]
+    public async Task<ActionResult<HealthCheckResponse>> HealthCheck()
+    {
+        try
+        {
+            // Attempt database connection to verify connectivity
+            await _db.ExecuteQueryAsync("SELECT 1 AS test");
+
+            return Ok(new HealthCheckResponse
+            {
+                Status = "healthy",
+                Database = "connected",
+                Version = "1.0.0"
+            });
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError($"Health check failed: {ex.Message}");
+            return StatusCode(503, new HealthCheckResponse
+            {
+                Status = "unhealthy",
+                Database = "disconnected",
+                Version = "1.0.0",
+                Error = ex.Message
+            });
+        }
+    }
+}
+
+/// <summary>
+/// Generic error response model.
+/// </summary>
+public class ErrorResponse
+{
+    public string Error { get; set; } = string.Empty;
+    public int StatusCode { get; set; }
+}

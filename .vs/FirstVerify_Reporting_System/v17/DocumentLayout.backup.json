@@ -1,0 +1,453 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AhaApps\\FirstVerify_Reporting_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\INDEX.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\INDEX.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\QUICK_REFERENCE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\QUICK_REFERENCE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\TESTING_CHECKLIST.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\TESTING_CHECKLIST.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\QUICK_START.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\QUICK_START.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\A-Z_COMPLETE_GUIDE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\A-Z_COMPLETE_GUIDE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\CONVERSION_COMPLETE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\CONVERSION_COMPLETE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\DatabaseConnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\DatabaseConnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Controllers\\ReportController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\Controllers\\ReportController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\setup.bat||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\setup.bat||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\wwwroot\\css\\style.css||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\wwwroot\\css\\style.css||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\wwwroot\\js\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\wwwroot\\js\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\SETUP_GUIDE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\SETUP_GUIDE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Services\\PivotSQLGenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\Services\\PivotSQLGenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Models\\HealthCheckResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\Models\\HealthCheckResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Models\\MetadataResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\Models\\MetadataResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Models\\ReportResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\Models\\ReportResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Models\\ReportRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\Models\\ReportRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\FirstVerify.Reporting.Api.csproj||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\FirstVerify.Reporting.Api.csproj||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Services\\DatabaseConnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:dotnet\\Services\\DatabaseConnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "INDEX.md",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\INDEX.md",
+              "RelativeDocumentMoniker": "dotnet\\INDEX.md",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\INDEX.md",
+              "RelativeToolTip": "dotnet\\INDEX.md",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAALsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-01-16T19:35:47.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QUICK_REFERENCE.md",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\QUICK_REFERENCE.md",
+              "RelativeDocumentMoniker": "dotnet\\QUICK_REFERENCE.md",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\QUICK_REFERENCE.md",
+              "RelativeToolTip": "dotnet\\QUICK_REFERENCE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-01-16T19:31:30.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TESTING_CHECKLIST.md",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\TESTING_CHECKLIST.md",
+              "RelativeDocumentMoniker": "dotnet\\TESTING_CHECKLIST.md",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\TESTING_CHECKLIST.md",
+              "RelativeToolTip": "dotnet\\TESTING_CHECKLIST.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-01-16T19:31:17.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QUICK_START.md",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\QUICK_START.md",
+              "RelativeDocumentMoniker": "dotnet\\QUICK_START.md",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\QUICK_START.md",
+              "RelativeToolTip": "dotnet\\QUICK_START.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-01-16T19:30:51.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Program.cs",
+              "RelativeDocumentMoniker": "dotnet\\Program.cs",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Program.cs",
+              "RelativeToolTip": "dotnet\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T19:05:36.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "A-Z_COMPLETE_GUIDE.md",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\A-Z_COMPLETE_GUIDE.md",
+              "RelativeDocumentMoniker": "dotnet\\A-Z_COMPLETE_GUIDE.md",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\A-Z_COMPLETE_GUIDE.md",
+              "RelativeToolTip": "dotnet\\A-Z_COMPLETE_GUIDE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAM4DAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-01-16T19:30:41.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CONVERSION_COMPLETE.md",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\CONVERSION_COMPLETE.md",
+              "RelativeDocumentMoniker": "dotnet\\CONVERSION_COMPLETE.md",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\CONVERSION_COMPLETE.md",
+              "RelativeToolTip": "dotnet\\CONVERSION_COMPLETE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-01-16T19:26:11.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "dotnet\\wwwroot\\css\\style.css",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "dotnet\\wwwroot\\css\\style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-16T19:06:36.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "setup.bat",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\setup.bat",
+              "RelativeDocumentMoniker": "dotnet\\setup.bat",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\setup.bat",
+              "RelativeToolTip": "dotnet\\setup.bat",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000614|",
+              "WhenOpened": "2026-01-16T19:06:42.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "dotnet\\Controllers\\ReportController.cs",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "dotnet\\Controllers\\ReportController.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAYwKsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T19:05:31.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "dotnet\\DatabaseConnection.cs",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\DatabaseConnection.cs",
+              "RelativeToolTip": "dotnet\\DatabaseConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T19:23:58.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "app.js",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\wwwroot\\js\\app.js",
+              "RelativeDocumentMoniker": "dotnet\\wwwroot\\js\\app.js",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\wwwroot\\js\\app.js",
+              "RelativeToolTip": "dotnet\\wwwroot\\js\\app.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-16T19:06:33.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "dotnet\\wwwroot\\index.html",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\wwwroot\\index.html",
+              "RelativeToolTip": "dotnet\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-16T19:06:27.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": ".gitignore",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\.gitignore",
+              "RelativeDocumentMoniker": "dotnet\\.gitignore",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\.gitignore",
+              "RelativeToolTip": "dotnet\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-16T19:06:21.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SETUP_GUIDE.md",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\SETUP_GUIDE.md",
+              "RelativeDocumentMoniker": "dotnet\\SETUP_GUIDE.md",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\SETUP_GUIDE.md",
+              "RelativeToolTip": "dotnet\\SETUP_GUIDE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-01-16T19:06:18.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\README.md",
+              "RelativeDocumentMoniker": "dotnet\\README.md",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\README.md",
+              "RelativeToolTip": "dotnet\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-01-16T19:06:06.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "dotnet\\appsettings.Development.json",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\appsettings.Development.json",
+              "RelativeToolTip": "dotnet\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-16T19:05:44.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\appsettings.json",
+              "RelativeDocumentMoniker": "dotnet\\appsettings.json",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\appsettings.json",
+              "RelativeToolTip": "dotnet\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-16T19:05:40.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PivotSQLGenerator.cs",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Services\\PivotSQLGenerator.cs",
+              "RelativeDocumentMoniker": "dotnet\\Services\\PivotSQLGenerator.cs",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Services\\PivotSQLGenerator.cs",
+              "RelativeToolTip": "dotnet\\Services\\PivotSQLGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T19:05:23.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HealthCheckResponse.cs",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Models\\HealthCheckResponse.cs",
+              "RelativeDocumentMoniker": "dotnet\\Models\\HealthCheckResponse.cs",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Models\\HealthCheckResponse.cs",
+              "RelativeToolTip": "dotnet\\Models\\HealthCheckResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T19:05:02.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MetadataResponse.cs",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Models\\MetadataResponse.cs",
+              "RelativeDocumentMoniker": "dotnet\\Models\\MetadataResponse.cs",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Models\\MetadataResponse.cs",
+              "RelativeToolTip": "dotnet\\Models\\MetadataResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T19:05:00.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ReportResponse.cs",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Models\\ReportResponse.cs",
+              "RelativeDocumentMoniker": "dotnet\\Models\\ReportResponse.cs",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Models\\ReportResponse.cs",
+              "RelativeToolTip": "dotnet\\Models\\ReportResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T19:04:57.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ReportRequest.cs",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Models\\ReportRequest.cs",
+              "RelativeDocumentMoniker": "dotnet\\Models\\ReportRequest.cs",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Models\\ReportRequest.cs",
+              "RelativeToolTip": "dotnet\\Models\\ReportRequest.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T19:04:51.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FirstVerify.Reporting.Api.csproj",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\FirstVerify.Reporting.Api.csproj",
+              "RelativeDocumentMoniker": "dotnet\\FirstVerify.Reporting.Api.csproj",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\FirstVerify.Reporting.Api.csproj",
+              "RelativeToolTip": "dotnet\\FirstVerify.Reporting.Api.csproj",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-16T19:04:47.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Services\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "dotnet\\Services\\DatabaseConnection.cs",
+              "ToolTip": "D:\\AhaApps\\FirstVerify_Reporting_System\\dotnet\\Services\\DatabaseConnection.cs",
+              "RelativeToolTip": "dotnet\\Services\\DatabaseConnection.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAMBdwHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T19:05:11.565Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

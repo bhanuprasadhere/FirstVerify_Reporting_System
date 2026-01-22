@@ -1,0 +1,159 @@
+﻿using System.Data;
+using System.Data.Odbc;
+
+namespace FirstVerify.Reporting.Api.Services;
+
+/// <summary>
+/// Handles MS SQL Server database connections and queries.
+/// </summary>
+public interface IDatabaseConnection
+{
+    /// <summary>
+    /// Execute a SELECT query and return results as list of dictionaries.
+    /// </summary>
+    Task<List<Dictionary<string, object?>>> ExecuteQueryAsync(string query, OdbcParameter[]? parameters = null);
+
+    /// <summary>
+    /// Fetch all unique QuestionText values from the database.
+    /// </summary>
+    Task<List<string>> GetMetadataAsync();
+}
+
+/// <summary>
+/// Implementation of database connection for MS SQL Server using ODBC.
+/// </summary>
+public class DatabaseConnection : IDatabaseConnection
+{
+    private readonly string _server;
+    private readonly string _database;
+    private readonly string _username;
+    private readonly string _password;
+    private readonly string _driver;
+    private readonly ILogger<DatabaseConnection> _logger;
+
+    /// <summary>
+    /// Initializes a new instance of the DatabaseConnection class.
+    /// </summary>
+    public DatabaseConnection(IConfiguration configuration, ILogger<DatabaseConnection> logger)
+    {
+        _logger = logger;
+        _server = configuration["Database:Server"] ?? throw new InvalidOperationException("Database:Server is not configured");
+        _database = configuration["Database:Name"] ?? throw new InvalidOperationException("Database:Name is not configured");
+        _username = configuration["Database:Username"] ?? string.Empty;
+        _password = configuration["Database:Password"] ?? string.Empty;
+        _driver = configuration["Database:Driver"] ?? "ODBC Driver 17 for SQL Server";
+
+        if (string.IsNullOrEmpty(_server) || string.IsNullOrEmpty(_database))
+        {
+            throw new InvalidOperationException(
+                "Database configuration missing. Please ensure Database:Server and Database:Name are set.");
+        }
+    }
+
+    private OdbcConnection GetConnection()
+    {
+        try
+        {
+            string connectionString = BuildConnectionString();
+            var connection = new OdbcConnection(connectionString);
+            return connection;
+        }
+        catch (OdbcException ex)
+        {
+            _logger.LogError($"Failed to connect to database server '{_server}', database '{_database}'. Error: {ex.Message}");
+            throw new InvalidOperationException(
+                $"Failed to connect to database server '{_server}', database '{_database}'. Error: {ex.Message}", ex);
+        }
+    }
+
+    private string BuildConnectionString()
+    {
+        if (!string.IsNullOrEmpty(_username) && !string.IsNullOrEmpty(_password))
+        {
+            // SQL Server authentication
+            return $"DRIVER={{{_driver}}};" +
+                   $"SERVER={_server};" +
+                   $"DATABASE={_database};" +
+                   $"UID={_username};" +
+                   $"PWD={_password};";
+        }
+        else
+        {
+            // Windows authentication (Trusted Connection)
+            return $"DRIVER={{{_driver}}};" +
+                   $"SERVER={_server};" +
+                   $"DATABASE={_database};" +
+                   $"Trusted_Connection=yes;";
+        }
+    }
+
+    public async Task<List<Dictionary<string, object?>>> ExecuteQueryAsync(string query, OdbcParameter[]? parameters = null)
+    {
+        var results = new List<Dictionary<string, object?>>();
+
+        try
+        {
+            using (var connection = GetConnection())
+            {
+                await connection.OpenAsync();
+
+                using (var command = new OdbcCommand(query, connection))
+                {
+                    if (parameters != null)
+                    {
+                        command.Parameters.AddRange(parameters);
+                    }
+
+                    using (var reader = await command.ExecuteReaderAsync())
+                    {
+                        while (await reader.ReadAsync())
+                        {
+                            var row = new Dictionary<string, object?>();
+                            for (int i = 0; i < reader.FieldCount; i++)
+                            {
+                                row[reader.GetName(i)] = reader.IsDBNull(i) ? null : reader.GetValue(i);
+                            }
+                            results.Add(row);
+                        }
+                    }
+                }
+            }
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError($"Database error: {ex.Message}");
+            throw;
+        }
+
+        return results;
+    }
+
+    public async Task<List<string>> GetMetadataAsync()
+    {
+        var query = @"
+            SELECT DISTINCT LEFT(q.QuestionText, 120) AS QuestionText
+            FROM dbo.Questions q
+            INNER JOIN dbo.PrequalificationEMRStatsValues pesv 
+                ON q.QuestionID = pesv.QuestionId
+            WHERE q.QuestionText IS NOT NULL 
+                AND LEN(TRIM(q.QuestionText)) > 0
+            ORDER BY QuestionText ASC
+        ";
+
+        try
+        {
+            var results = await ExecuteQueryAsync(query);
+            var questions = results
+                .Select(row => row["QuestionText"]?.ToString() ?? string.Empty)
+                .Where(q => !string.IsNullOrEmpty(q))
+                .ToList();
+
+            return questions;
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError($"Error fetching metadata: {ex.Message}");
+            throw;
+        }
+    }
+}

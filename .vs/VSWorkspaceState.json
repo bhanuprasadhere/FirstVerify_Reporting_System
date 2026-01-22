@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\dotnet\\Controllers",
+    "\\dotnet\\Models",
+    "\\dotnet\\Services",
+    "\\dotnet\\wwwroot",
+    "\\dotnet\\wwwroot\\css",
+    "\\dotnet\\wwwroot\\js",
+    "\\python\\app"
+  ],
+  "SelectedNode": "\\dotnet",
+  "PreviewInSolutionExplorer": false
+}
